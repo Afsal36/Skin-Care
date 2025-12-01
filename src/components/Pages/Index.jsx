@@ -337,9 +337,10 @@ function Index() {
       </div>
       <div className="discover-info mt-3">
         <div>From Our Blog</div>
-        <button className="btn mt-2">
-          Read More <i className="bi bi-arrow-right ms-2"></i>
-        </button>
+       <Link to="/blog" className="btn mt-2">
+  Read More <i className="bi bi-arrow-right ms-2"></i>
+</Link>
+
       </div>
     </div>
   </div>
