@@ -1,0 +1,132 @@
+[
+ 
+  {
+    "id": 1,
+    "image": "/Images/product-3-1.webp",
+    "secondImage": "/Images/product-3-2.webp",
+    "ProductName": "Enriched Hand & Body Wash",
+    "price": "$18.00",
+    "tag": "Hot"
+  },
+  {
+    "id": 2,
+    "image": "/Images/product-4-1.webp",
+    "secondImage": "/Images/product-4-2.webp",
+    "ProductName": "Shield Shampoo",
+    "price": "$32.00",
+    "oldPrice": "$40.00",
+    "tag": "Sale"
+  },
+  {
+    "id": 3,
+    "image": "/Images/product-5-1.webp",
+    "secondImage": "/Images/product-5-2.webp",
+    "ProductName": "Enriched Hand Wash",
+    "price": "$28.00",
+    "tag": "New"
+  },
+  {
+    "id": 4,
+    "image": "/Images/product-6-1.webp",
+    "secondImage": "/Images/product-6-2.webp",
+    "ProductName": "Enriched Duo",
+    "price": "$22.00"
+  },
+  {
+    "id": 5,
+    "image": "/Images/product-7-1.webp",
+    "secondImage": "/Images/product-7-2.webp",
+    "ProductName": "Shield Spray",
+    "price": "$17.00",
+    "tag": "Hot"
+  },
+  {
+    "id": 6,
+    "image": "/Images/product-8-1.webp",
+    "secondImage": "/Images/product-8-2.webp",
+    "ProductName": "Nourishing Eye Cream",
+    "price": "$20.00"
+  },
+  {
+    "id": 7,
+    "image": "/Images/product-9-1.webp",
+    "secondImage": "/Images/product-9-2.webp",
+    "ProductName": "Nourishing Moisture Mask",
+    "price": "$19.00",
+    "tag": "Sale"
+  },
+  {
+    "id": 8,
+    "image": "/Images/product-10-1.webp",
+    "secondImage": "/Images/product-10-2.webp",
+    "ProductName": "Moisturizing Polishing Treatment",
+    "price": "$30.00"
+  },
+  {
+    "id": 9,
+    "image": "/Images/product-11-1.webp",
+    "secondImage": "/Images/product-11-2.webp",
+    "ProductName": "Scalp Moisturizing Cream ",
+    "price": "$14.00"
+  },
+  {
+    "id": 10,
+    "image": "/Images/product-12-1.webp",
+    "secondImage": "/Images/product-12-2.webp",
+    "ProductName": "Natural Coconut Cleansing Oil",
+    "price": "$34.00",
+    "oldPrice": "$42.00",
+    "tag": "New"
+  },
+  {
+    "id": 11,
+    "image": "/Images/product-13-1.webp",
+    "secondImage": "/Images/product-13-2.webp",
+    "ProductName": "Sideway Travel Case Set",
+    "price": "$12.00"
+  },
+  {
+    "id": 12,
+    "image": "/Images/product-14-1.webp",
+    "secondImage": "/Images/product-14-2.webp",
+    "ProductName": "Untangling Comb",
+    "price": "$25.00",
+    "oldPrice":"%130.00",
+    "tag": "Hot"
+  },
+  {
+    "id": 13,
+    "image": "/Images/product-15-1.webp",
+    "secondImage": "/Images/product-15-2.webp",
+    "ProductName": "Vacation Travel Case Set",
+    "price": "$43.00",
+    "oldPrice":"$85.00",
+    "tag":"Sale"
+  },
+  {
+    "id": 14,
+    "image": "/Images/product-16-1.webp",
+    "secondImage": "/Images/product-16-2.webp",
+    "ProductName": "Vaulted Mirror",
+    "price": "$27.00",
+    "tag": "Sale"
+  }, 
+  {
+    "id": 15,
+    "image": "/Images/product-1-1.webp",
+    "secondImage": "/Images/product-1-2.webp",
+    "ProductName": "Shield Conditioner",
+    "price": "$26.00",
+    "tag": "New"
+  },
+  {
+    "id": 16,
+    "image": "/Images/product-2-1.webp",
+    "secondImage": "/Images/product-2-2.webp",
+    "ProductName": "Perfecting Facial Oil",
+    "price": "$15.00",
+    "oldPrice": "$21.00",
+    "tag": "New"
+  }
+]
+

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Tips & Procedure To Apply Luxury Beauty Cosmetic Cream",
+    "title": "Natural Cleanser",
+    "image": "/Images/blog-1.webp",
+    "author": "By Hieu Bui",
+    "date": "Jan 10, 2025"
+  },
+  {
+    "id": 2,
+    "name": "Skincare Secrets For A Brighter Looking Skin",
+    "title": "Daily Routine Care",
+    "image": "/Images/blog-2.webp",
+    "author": "By Maria Lee",
+    "date": "Feb 02, 2025"
+  },
+  {
+    "id": 3,
+    "name": "How To Reduce Acne Naturally At Home",
+    "title": "Acne Treatment",
+    "image": "/Images/blog-3.webp",
+    "author": "By Emma Stone",
+    "date": "Jan 23, 2025"
+  },
+  {
+    "id": 4,
+    "name": "Why Regular Facial Massage Is Important",
+    "title": "Self Care Tips",
+    "image": "/Images/blog-4.webp",
+    "author": "By Hieu Bui",
+    "date": "Mar 05, 2025"
+  },
+  {
+    "id": 5,
+    "name": "Top 10 Organic Skin Care Ingredients",
+    "title": "Organic Cosmetics",
+    "image": "/Images/blog-5.webp",
+    "author": "By Maria Lee",
+    "date": "Feb 18, 2025"
+  },
+  {
+    "id": 6,
+    "name": "Best Moisturizers For Dry Skin In Winter",
+    "title": "Skin Treatment",
+    "image": "/Images/blog-6.webp",
+    "author": "By Anna Smith",
+    "date": "Jan 29, 2025"
+  },
+  {
+    "id": 7,
+    "name": "Beginner Guide To Luxury Beauty Products",
+    "title": "Beauty Basics",
+    "image": "/Images/blog-7.webp",
+    "author": "By Emma Stone",
+    "date": "Feb 13, 2025"
+  },
+  {
+    "id": 8,
+    "name": "Benefits Of Using Natural Face Wash",
+    "title": "Face Care",
+    "image": "/Images/blog-8.webp",
+    "author": "By Anna Smith",
+    "date": "Jan 05, 2025"
+  },
+  {
+    "id": 9,
+    "name": "How To Identify Best Sunscreen For Your Skin",
+    "title": "Skin Protection",
+    "image": "/Images/blog-9.webp",
+    "author": "By Hieu Bui",
+    "date": "Feb 20, 2025"
+  },
+  {
+    "id": 10,
+    "name": "Luxury Spa Tips To Glow Your Skin",
+    "title": "Spa & Care",
+    "image": "/Images/blog-10.webp",
+    "author": "By Maria Lee",
+    "date": "Jan 15, 2025"
+  },
+  {
+    "id": 11,
+    "name": "How To Build Perfect Night Skincare Routine",
+    "title": "Night Cream",
+    "image": "/Images/blog-11.webp",
+    "author": "By Emma Stone",
+    "date": "Mar 01, 2025"
+  },
+  {
+    "id": 12,
+    "name": "Best Beauty Hacks For Everyday Glow",
+    "title": "Glow Treatment",
+    "image": "/Images/blog-12.webp",
+    "author": "By Anna Smith",
+    "date": "Feb 07, 2025"
+  }
+]
