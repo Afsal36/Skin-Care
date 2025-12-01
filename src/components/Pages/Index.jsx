@@ -206,8 +206,7 @@ function Index() {
 </Swiper>
 
 {/* ADD THIS JUST BELOW SWIPER */}
-<div className="product-swiper-prev">‹</div>
-<div className="product-swiper-next">›</div>
+
 
         </div>
       </div>
